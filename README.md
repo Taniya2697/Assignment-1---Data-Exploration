@@ -1,4 +1,4 @@
-[Excel Assignment 1 - Data Exploration.xlsx](https://github.com/user-attachments/files/35578385/Excel.Assignment.1.-.Data.Exploration.xlsx)
+
 # Assignment-1---Data-Exploration
 
 In this assignment I have explored a product dataset using Excel and performed basic Excel functions, applied
