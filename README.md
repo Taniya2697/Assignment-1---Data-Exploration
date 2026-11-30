@@ -32,19 +32,19 @@ The Basic Functions used to Explore the Dataset in this assignment are :
 11. IF() = Using IF function, created a new column named Price Range and categorized the products with a price range of
           greater than or equal to $500 as High Price and the remaining as Standard price
     
-   =IF(logical_test,[value_if_true],[value_if_false])
+    =IF(logical_test,[value_if_true],[value_if_false])
 
 13. SUMIF() = SUMIF function is used calculate the total price of products in the "Electronics" Category.
 
-   =SUMIF(range,criteria,[sum_range])
+    =SUMIF(range,criteria,[sum_range])
 
 15. COUNTIF() = COUNTIF function is used to count the number of products with a price less than $100
 
-   =COUNTIF(range,criteria)
+    =COUNTIF(range,criteria)
 
 17.  LEFT() – Extracted the first two characters to create the Day column.
     
-    =LEFT(text,[num_chars])
+     =LEFT(text,[num_chars])
 
 19. RIGHT() – Extracted the last two characters to create the Country Code column.
     
